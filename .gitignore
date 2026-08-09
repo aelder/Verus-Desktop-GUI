@@ -1,2 +1,5 @@
-#ide
+# IDE state
 /.idea
+
+# macOS Finder metadata
+.DS_Store
